@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 from typing import Any
 
 from document_model.ast import Block, Inline
@@ -109,10 +108,3 @@ def blocks_from_json(data: dict[str, Any]) -> list[Block]:
     doc = data.get("document") or {}
     children = doc.get("children") or []
     return [_block_from_dict(c) for c in children if isinstance(c, dict)]
-
-
-def parse_markdown_file(path: Path | str) -> list[Block]:
-    from document_model.parser import parse_markdown
-
-    text = Path(path).read_text(encoding="utf-8")
-    return parse_markdown(text)

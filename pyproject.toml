@@ -4,19 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "document-model"
-version = "0.1.0"
-description = "Document AST, markdown parsing, and canonical model"
+version = "0.2.0"
+description = "Document AST, canonical model, and JSON schema"
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = [
-    "mistune>=3.0.0",
-]
+dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0"]
-
-[project.scripts]
-document-model = "document_model.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,25 +1,20 @@
 Metadata-Version: 2.4
 Name: document-model
-Version: 0.1.0
-Summary: Document AST, markdown parsing, and canonical model
+Version: 0.2.0
+Summary: Document AST, canonical model, and JSON schema
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown
-Requires-Dist: mistune>=3.0.0
 Provides-Extra: dev
 Requires-Dist: pytest>=7.0; extra == "dev"
 
 # document-model
 
-Core document AST, markdown parsing, and canonical comparison model.
+Core document AST types, canonical comparison model, and versioned JSON schema.
+
+Parsing markdown lives in **`document-markdown`**.
 
 ## API
 
 ```python
-from document_model import Block, parse_markdown, blocks_to_json, blocks_from_json
-```
-
-## CLI
-
-```bash
-document-model parse --input body.md --output ast.json
+from document_model import Block, Inline, blocks_to_json, blocks_from_json
 ```

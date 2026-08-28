@@ -3,16 +3,9 @@ pyproject.toml
 src/document_model/__init__.py
 src/document_model/ast.py
 src/document_model/canonical.py
-src/document_model/cli.py
-src/document_model/contents_processor.py
-src/document_model/math_segments.py
-src/document_model/mistune_ast.py
-src/document_model/parser.py
 src/document_model/schema.py
 src/document_model.egg-info/PKG-INFO
 src/document_model.egg-info/SOURCES.txt
 src/document_model.egg-info/dependency_links.txt
-src/document_model.egg-info/entry_points.txt
 src/document_model.egg-info/requires.txt
 src/document_model.egg-info/top_level.txt
-tests/test_contents_processor.py
