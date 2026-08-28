@@ -8,6 +8,7 @@ from document_model.ast import Block, Inline
 
 SCHEMA_NAME = "document-model"
 SCHEMA_VERSION = "1.0"
+# Keep in sync with document-platform/schemas/document-model/1.0.json
 SUPPORTED_VERSIONS = frozenset({"1.0"})
 
 
