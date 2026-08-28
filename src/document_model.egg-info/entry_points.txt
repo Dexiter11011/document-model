@@ -1,0 +1,2 @@
+[console_scripts]
+document-model = document_model.cli:main
